@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+
+# Data files (too large for github)
+data/raw/
+data/processed/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac files
+.DS_Store
+.DS_Store?
+._*
+
+# Models (too large for github)
+models/
+
+# Outputs
+outputs/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# uv cache
+.uv/
+
+# Jupyter
+*.ipynb_checkpoints
